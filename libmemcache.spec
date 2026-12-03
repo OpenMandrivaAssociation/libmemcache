@@ -5,7 +5,7 @@
 Summary:	A high performance C API for memcached
 Name:		libmemcache
 Version:	1.4.0
-Release:	1.rc2.8
+Release:	1.rc2.9
 Group:		System/Libraries
 License:	BSD-like
 URL:		https://people.freebsd.org/~seanc/libmemcache/
